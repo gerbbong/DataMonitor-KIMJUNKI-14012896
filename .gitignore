@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+
+# Build outputs
+x64/
+x86/
+Debug/
+Release/
+DataMonitor/x64/
+DataMonitor/Debug/
+
+# Runtime data
+data.json
+
+# Object files
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.tlog
